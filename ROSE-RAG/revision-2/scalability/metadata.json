@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "clock": "perf_counter",
+  "time_scope": "solver only; independent policy evaluation excluded",
+  "horizon_exact_limit": 10,
+  "max_absolute_parity_error": 1.6653345369377348e-16,
+  "parity_cases": 144,
+  "synthetic_cases": 54,
+  "paid_API_requests": 0,
+  "paid_API_cost_USD": 0,
+  "remaining_total_API_budget_USD": 2.5
+}

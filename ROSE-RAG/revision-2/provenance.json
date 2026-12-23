@@ -1,0 +1,256 @@
+[
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_03B_RETRIEVAL_SEND_ME_20261219T052617Z_ffdf8d96.zip",
+    "original_archive_sha256": "0a27a32738f7505e2ea3d3f3922d0035928899ec75b489326f10712117cadac4",
+    "distributed_sha256": "0a27a32738f7505e2ea3d3f3922d0035928899ec75b489326f10712117cadac4",
+    "omitted_members": []
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_03F_AUDIT_SEND_ME_20261219T140204Z_224b527c.zip",
+    "original_archive_sha256": "57305616c1bc05f9bdf7b7af1b06b5cfb4486e4a543a90182c853670e24545df",
+    "distributed_sha256": "57305616c1bc05f9bdf7b7af1b06b5cfb4486e4a543a90182c853670e24545df",
+    "omitted_members": []
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_04_PREDICTIVE_SEND_ME_20261219T141006Z_e6d0fe15.zip",
+    "original_archive_sha256": "798450f0259d89bf6d3ec50cb0f0ce06f0a589e2dd8d5f05613e922d4ac56578",
+    "distributed_sha256": "798450f0259d89bf6d3ec50cb0f0ce06f0a589e2dd8d5f05613e922d4ac56578",
+    "omitted_members": []
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_05_READINESS_SEND_ME_20261220T054055Z_fa526faa.zip",
+    "original_archive_sha256": "5eb0bf2fa62553a5aa3600bbc70e5924a5f2943c3f45fde7899e69e4a29fc2ef",
+    "distributed_sha256": "5eb0bf2fa62553a5aa3600bbc70e5924a5f2943c3f45fde7899e69e4a29fc2ef",
+    "omitted_members": []
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_06_CORRECTION_PATH_SEND_ME_20261220T055050Z_f1c3118e.zip",
+    "original_archive_sha256": "16c2b3d3928a237a1bcb5b26c52a8c576b22d0acb3f5abc817e6453ff8a404ff",
+    "distributed_sha256": "16c2b3d3928a237a1bcb5b26c52a8c576b22d0acb3f5abc817e6453ff8a404ff",
+    "omitted_members": []
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_07_Scientific_Feasibility_Review(1).zip",
+    "original_archive_sha256": "7b9c42cd397042549a89fa3e8cd2ebba0d05f3ccf6c172172b3e6b8d6f736b8c",
+    "distributed_sha256": "3a384155a695f901e3e3bda7ca261d3112a704af372ec515632cd610fff9b5f4",
+    "omitted_members": [
+      "Scientific_Feasibility_Review.md"
+    ]
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_09_Offline_Scalability_Results.zip",
+    "original_archive_sha256": "d184768402898936bbcb5f9acb4ac074d454ce2d2f28a293a964c61affd6a2ce",
+    "distributed_sha256": "75adf1d3928ca225270c3bed865acaab1f946b087409c662bb1b11d5ac8e8d0f",
+    "omitted_members": [
+      "make_report.py",
+      "report.md"
+    ]
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_11_APPLICABILITY_SEND_ME_20261222T063934Z_a520496f.zip",
+    "original_archive_sha256": "91df565557adaee76c5502af0324c3686f34f5b8a7a78b5114a46a5be6a3f7b3",
+    "distributed_sha256": "91df565557adaee76c5502af0324c3686f34f5b8a7a78b5114a46a5be6a3f7b3",
+    "omitted_members": []
+  },
+  {
+    "file": "inputs/ROSE_RAG_R2_DEV_12_PILOT_SEND_ME_20261222T074653Z_095d5936_ef8fe3.zip",
+    "original_archive_sha256": "0a27a0e7ad8ad05d1fd71e6163d90adf6453c17cea38d48c872e020d8125bc51",
+    "distributed_sha256": "0a27a0e7ad8ad05d1fd71e6163d90adf6453c17cea38d48c872e020d8125bc51",
+    "omitted_members": []
+  },
+  {
+    "file": "calibration_inputs/ROSE_RAG_R2_E5_06_TRAIN_CALIBRATION_SEND_ME_20261215T060333Z_cc15858d.zip",
+    "original_archive_sha256": "f51105388d1bfada695f1a77ea93dac75dcf19f88c301edf9b0968c298afe5d5",
+    "distributed_sha256": "f51105388d1bfada695f1a77ea93dac75dcf19f88c301edf9b0968c298afe5d5",
+    "omitted_members": []
+  },
+  {
+    "file": "calibration_inputs/ROSE_RAG_R2_E5_07_SOLVER_VALIDATION_SEND_ME_20261215T061515Z_01f9c8d6.zip",
+    "original_archive_sha256": "b89b24e90efe6e8ea831bbb54db6f00d10079ea4939450dbb5f40f5df9ea87d3",
+    "distributed_sha256": "b89b24e90efe6e8ea831bbb54db6f00d10079ea4939450dbb5f40f5df9ea87d3",
+    "omitted_members": []
+  },
+  {
+    "file": "notebooks/DEV11_controlled_applicability_v1.0.1.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_11_Offline_HCR_Applicability_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "196d5ba2f343d8d533d89100b2b9023d03747de8ca358346b3fcbd25f9f36a7b",
+    "distributed_sha256": "791f114d223408402e882cbf7f981cc0a53437508662b276dcd6a25e30e18d5b",
+    "changes": [
+      "summary axis fix",
+      "new runner/version hash",
+      "English opening documentation",
+      "clear notebook metadata and outputs"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_02B_1_D_Tune_Offline_Reference_Routing_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_02B_1_D_Tune_Offline_Reference_Routing_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "e85f4fe0648e3c5861ee9a0268357b42ef1155b1f33f60614788805ec218b2b6",
+    "distributed_sha256": "41cd3f2d1318f11663b8d2bc52e56561f400655c9705e77943bb8cd81a9eef36",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_02B_2_D_Tune_Semantic_Judgement_Literal_Audit_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_02B_2_D_Tune_Semantic_Judgement_Literal_Audit_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "e7f5f09d223e220af05111dfb0c43860e88b04218a8c0f072583e57de4247315",
+    "distributed_sha256": "1f128b739febf7bf0ad46eed5f268a0629e9587566df8607afd142c56c158df0",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_02B_3_D_Tune_Operational_Y_Lock_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_02B_3_D_Tune_Operational_Y_Lock_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "19264bf4b1172a135b791ee9f6d925572320da3bca46796735132df6a8e8dfe2",
+    "distributed_sha256": "31cfd8a7beffa96fb26903b795b3025557d71389b3a5e7ef04c8af24b5514a78",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_03A_D_Tune_Evidence_Acquisition_Plan_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_03A_D_Tune_Evidence_Acquisition_Plan_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "bdb9ef78e8356a48bed2d7ac98cde90dbb923879f7203396fd78257e4150f42d",
+    "distributed_sha256": "ef7b7ceeac0db5d12565b1e69dac4f0405b5551ea449bc8fc0a6732b8f27fe0a",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_03B_D_Tune_Resumable_Evidence_Acquisition_JupyterHub_v1.0.1.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_03B_D_Tune_Resumable_Evidence_Acquisition_JupyterHub_v1.0.1.ipynb",
+    "original_sha256": "59d9df2a3907085ec1076371e9c11317635b2ee9e9dc5361d5bd3e1ad4b101fa",
+    "distributed_sha256": "25c401c670ce30445b57e6620eff1f2972f255a77397a911a7045d5a84252f28",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_03C_D_Tune_Final_Retrieval_QA_Assessment_Preparation_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_03C_D_Tune_Final_Retrieval_QA_Assessment_Preparation_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "02d19b7dd201e64936ace03acc00110e6fa4343fcd8b82cd86c1ef79eba449aa",
+    "distributed_sha256": "4b282574852db8c9a9166c0df893d2d189ff642248be770c34c251aa2b0e065e",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_03D_D_Tune_Assessment_Offline_Preflight_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_03D_D_Tune_Assessment_Offline_Preflight_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "3f28178828f87876d0849ef9c61e78c2c9ec3bc0c6be31b763cbe3769dd59323",
+    "distributed_sha256": "222b0921ef3ed487d3ad4c4baa3d6d84fe7fee6c80320377f133f93f5bc5cdf1",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_03E_D_Tune_Resumable_Evidence_Assessment_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_03E_D_Tune_Resumable_Evidence_Assessment_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "dd6c9cdf4b1920f53766d996fd467ec31b9ce0778f18e328130d71bc6870d328",
+    "distributed_sha256": "c322f7bfa38c6224d288885acd687a0f55de3ade372901dca2eb39380cec9b69",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_03E_D_Tune_Resumable_Evidence_Assessment_Recovery_JupyterHub_v1.1.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_03E_D_Tune_Resumable_Evidence_Assessment_Recovery_JupyterHub_v1.1.0.ipynb",
+    "original_sha256": "3c937cddc84cc7119e888f6619f52405640e4bf8d0fea5d6ac2bee434f9506dc",
+    "distributed_sha256": "14501b0aa8a70b32663855917750bb142f44585482c0bb7e0846ec3a09122dd8",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_03F_D_Tune_Offline_Final_Assessment_Audit_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_03F_D_Tune_Offline_Final_Assessment_Audit_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "03956d087ba6061b67723a100687788d1d03534518b442a7df9132ebeaa3ad50",
+    "distributed_sha256": "bd347e7d983607bf2f6dc6bb7d891b004173365832cc5dc9e7ed568922d895ab",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_04_D_Tune_Frozen_Train_Predictive_Diagnostics_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_04_D_Tune_Frozen_Train_Predictive_Diagnostics_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "73771483f7801e3739cf31805fcf12d559900d54d2ae1154e4120e9c1962b2e1",
+    "distributed_sha256": "68b5f7348ca0b03460c4daf19a0a3de4d7da5092c38b94d73374c6e231ec535c",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_05_D_Tune_Planning_Readiness_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_05_D_Tune_Planning_Readiness_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "0d15c6b9a9fcb3f76da96e478442dd3b7f1b7d36db75d003c95fb127198689a8",
+    "distributed_sha256": "e162d659b48b3fd7d4e650ca7884b4bd353d08230867cc28dc8d79f94db9d72e",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_06_D_Tune_Correction_Path_Inventory_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_06_D_Tune_Correction_Path_Inventory_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "4aa9fbca4b6a197284c430e8d585d13ef942d7b295b57d48dd0c96d99f4b6a56",
+    "distributed_sha256": "a54c8d3d642e385b46713247bce4b21d2bbac783655367c87e94d26f6cfa804d",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only",
+      "omit embedded internal design document; requires original private inputs"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_12_Bounded_Real_Retrieval_Pilot_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_12_Bounded_Real_Retrieval_Pilot_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "fcbbb66c94d37d19cc5abe74c4e1c9c13c06a196e6a847f26d870fbdce4797e5",
+    "distributed_sha256": "3ca9471aa71b3619e92477c113b229e7eeb23eb46afa972de65d5e9677ae5204",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_DEV_02A_D_Tune_Natural_Candidate_Generation_JupyterHub_v1.0.2.ipynb",
+    "original_name": "ROSE_RAG_R2_DEV_02A_D_Tune_Natural_Candidate_Generation_JupyterHub_v1.0.2.ipynb",
+    "original_sha256": "47410c8ecbdc58fdeee799db3ee1acd2c3b231cfd8024e476e21066c4ed185e1",
+    "distributed_sha256": "df357bb2404c95c57178dccfa9c9610e59d056435420d3a2a83c25745a4b5210",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_E5_07_Solver_Validation_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_E5_07_Solver_Validation_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "9550b88fbfe80e13744b4aaa4c6c68f9f1fe7b7a6159da807d8d8955eeaa39bb",
+    "distributed_sha256": "8f4fd115ee78b9a39e630eeaa54fd5e3a2dcd49a3c05ead518ddc2c67e251e03",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  },
+  {
+    "file": "source_archive/ROSE_RAG_R2_E5_06_Probabilistic_Calibration_JupyterHub_v1.0.0.ipynb",
+    "original_name": "ROSE_RAG_R2_E5_06_Probabilistic_Calibration_JupyterHub_v1.0.0.ipynb",
+    "original_sha256": "b2a60737c4f53413ed8c7c31189cb82cb0c579496b8e69faf88723e136de05a0",
+    "distributed_sha256": "07ffd47fa24adb7387e55033e7c29468fe9c48a82534ed80fc6fb27e989eb9b4",
+    "changes": [
+      "clear notebook metadata and outputs",
+      "disable original final launch cell; archive only"
+    ]
+  }
+]

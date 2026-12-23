@@ -1,0 +1,1027 @@
+{
+  "stage": "DEV-10",
+  "status": "CONSOLIDATION_COMPLETE_SCOPE_AMENDMENT_PROPOSED_NOT_APPROVED",
+  "usd_additional_paid_api": 0,
+  "usd_remaining_author_cap": 2.5,
+  "source_hashes": {
+    "ROSE_RAG_R2_DEV_03B_RETRIEVAL_SEND_ME_20261219T052617Z_ffdf8d96.zip": "0a27a32738f7505e2ea3d3f3922d0035928899ec75b489326f10712117cadac4",
+    "ROSE_RAG_R2_DEV_03F_AUDIT_SEND_ME_20261219T140204Z_224b527c.zip": "57305616c1bc05f9bdf7b7af1b06b5cfb4486e4a543a90182c853670e24545df",
+    "ROSE_RAG_R2_DEV_04_PREDICTIVE_SEND_ME_20261219T141006Z_e6d0fe15.zip": "798450f0259d89bf6d3ec50cb0f0ce06f0a589e2dd8d5f05613e922d4ac56578",
+    "ROSE_RAG_R2_DEV_05_READINESS_SEND_ME_20261220T054055Z_fa526faa.zip": "5eb0bf2fa62553a5aa3600bbc70e5924a5f2943c3f45fde7899e69e4a29fc2ef",
+    "ROSE_RAG_R2_DEV_06_CORRECTION_PATH_SEND_ME_20261220T055050Z_f1c3118e.zip": "16c2b3d3928a237a1bcb5b26c52a8c576b22d0acb3f5abc817e6453ff8a404ff",
+    "ROSE_RAG_R2_DEV_07_Scientific_Feasibility_Review(1).zip": "3a384155a695f901e3e3bda7ca261d3112a704af372ec515632cd610fff9b5f4",
+    "ROSE_RAG_R2_DEV_09_Offline_Scalability_Results.zip": "75adf1d3928ca225270c3bed865acaab1f946b087409c662bb1b11d5ac8e8d0f"
+  },
+  "retrieval": [
+    {
+      "source": "S1",
+      "planned": 499,
+      "ok": 472,
+      "empty": 0,
+      "technical_failure": 27
+    },
+    {
+      "source": "S2",
+      "planned": 499,
+      "ok": 483,
+      "empty": 11,
+      "technical_failure": 5
+    },
+    {
+      "source": "S3",
+      "planned": 499,
+      "ok": 499,
+      "empty": 0,
+      "technical_failure": 0
+    }
+  ],
+  "orientation_known_Y": [
+    {
+      "source": "S1",
+      "y1_n": 349,
+      "y1_support": 186,
+      "y1_missing": 20,
+      "y0_n": 98,
+      "y0_support": 31,
+      "y0_missing": 8,
+      "alpha_low": 0.5329512893982808,
+      "alpha_high": 0.5902578796561605,
+      "beta_low": 0.3163265306122449,
+      "beta_high": 0.3979591836734694,
+      "gap_low": 0.13499210572481146,
+      "gap_high": 0.2739313490439156
+    },
+    {
+      "source": "S2",
+      "y1_n": 349,
+      "y1_support": 211,
+      "y1_missing": 5,
+      "y0_n": 98,
+      "y0_support": 34,
+      "y0_missing": 0,
+      "alpha_low": 0.6045845272206304,
+      "alpha_high": 0.6189111747851003,
+      "beta_low": 0.3469387755102041,
+      "beta_high": 0.3469387755102041,
+      "gap_low": 0.2576457517104263,
+      "gap_high": 0.2719723992748962
+    },
+    {
+      "source": "S3",
+      "y1_n": 349,
+      "y1_support": 159,
+      "y1_missing": 0,
+      "y0_n": 98,
+      "y0_support": 24,
+      "y0_missing": 1,
+      "alpha_low": 0.45558739255014324,
+      "alpha_high": 0.45558739255014324,
+      "beta_low": 0.24489795918367346,
+      "beta_high": 0.25510204081632654,
+      "gap_low": 0.2004853517338167,
+      "gap_high": 0.21068943336646978
+    }
+  ],
+  "complete_binary_triples": 460,
+  "cohort_complete_knownY": 415,
+  "cohort_knownY": 447,
+  "cohort_planned": 499,
+  "cross_assessor_binary_agreement": {
+    "n": 150,
+    "joint_valid": 148,
+    "agreement": 0.918918918918919,
+    "kappa": 0.8359201773835921
+  },
+  "frozen_predictive": {
+    "joint_minus_prior_brier": {
+      "mean": -0.00943173195673567,
+      "percentile95": [
+        -0.02096872771360694,
+        0.0013868320337525279
+      ]
+    },
+    "joint_minus_prior_logloss": {
+      "mean": -0.028850794677328748,
+      "percentile95": [
+        -0.061046254844900075,
+        0.003093289896056934
+      ]
+    },
+    "joint_minus_product_cbrier": {
+      "mean": -0.009750209302089892,
+      "percentile95": [
+        -0.01637131929096674,
+        -0.003145501548846043
+      ]
+    },
+    "joint_minus_product_nll": {
+      "mean": -0.03621260319008314,
+      "percentile95": [
+        -0.06054259635141767,
+        -0.010773479979219952
+      ]
+    },
+    "joint_minus_product_pbrier": {
+      "mean": 0.00017224124351126926,
+      "percentile95": [
+        -0.0024322756122637837,
+        0.003011238033877713
+      ]
+    },
+    "joint_minus_product_ploss": {
+      "mean": -0.0016517163595158547,
+      "percentile95": [
+        -0.011600470012866747,
+        0.008142227126718448
+      ]
+    },
+    "product_minus_prior_brier": {
+      "mean": -0.00960397320024694,
+      "percentile95": [
+        -0.023202948296472882,
+        0.0034315577764839466
+      ]
+    },
+    "product_minus_prior_logloss": {
+      "mean": -0.027199078317812972,
+      "percentile95": [
+        -0.06825502247374247,
+        0.01377453730821427
+      ]
+    }
+  },
+  "reference": [
+    {
+      "all_C3_observed_priors_HCR_Rect_same": true,
+      "all_calibrator_priors_HCR_Rect_same": true,
+      "library": "J33",
+      "reference_HCR_Rect_different_tree_questions": 0,
+      "reference_Nominal_different_tree_questions": 1
+    },
+    {
+      "all_C3_observed_priors_HCR_Rect_same": true,
+      "all_calibrator_priors_HCR_Rect_same": true,
+      "library": "P65",
+      "reference_HCR_Rect_different_tree_questions": 0,
+      "reference_Nominal_different_tree_questions": 14
+    },
+    {
+      "all_C3_observed_priors_HCR_Rect_same": true,
+      "all_calibrator_priors_HCR_Rect_same": true,
+      "library": "J09",
+      "reference_HCR_Rect_different_tree_questions": 0,
+      "reference_Nominal_different_tree_questions": 0
+    },
+    {
+      "all_C3_observed_priors_HCR_Rect_same": true,
+      "all_calibrator_priors_HCR_Rect_same": true,
+      "library": "J17",
+      "reference_HCR_Rect_different_tree_questions": 0,
+      "reference_Nominal_different_tree_questions": 0
+    },
+    {
+      "all_C3_observed_priors_HCR_Rect_same": true,
+      "all_calibrator_priors_HCR_Rect_same": true,
+      "library": "P08_R1_DIAGNOSTIC",
+      "reference_HCR_Rect_different_tree_questions": 0,
+      "reference_Nominal_different_tree_questions": 14
+    }
+  ],
+  "reference_J33_bounds": {
+    "HCR_minus_Nominal_full": -2.2974900850652352e-05,
+    "HCR_minus_Nominal_lower_belief": -0.0008188911088911089,
+    "HCR_minus_Rect_full": 0.0,
+    "HCR_minus_Rect_lower_belief": 0.0,
+    "HCR_minus_Selective_Internal_full_outcome_bounds": [
+      -0.005112147932228092,
+      0.012923924212060484
+    ],
+    "HCR_minus_Selective_Internal_lower_belief_bounds": [
+      -0.18221155844155842,
+      0.4606455844155844
+    ],
+    "bound_assumptions": "common cached corrector, identical ordered paths, no extra correctness-dependent exclusions; correction terminal loss ranges [0,1], includes technical/semantic abstention penalty .3; normalized acquisition cost only; no empirical final answer score computed; not a confidence interval. Under pinned terminal mapping, the sole nominal/tree divergence is a failed S1 attempt with abstention either way."
+  },
+  "J33_sensitivity": [
+    {
+      "all_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Internal_Only": [
+            0.21445783132530122,
+            0.21445783132530122
+          ],
+          "Nominal": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Rect": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Selective_Internal": [
+            0.20578313253012048,
+            0.20578313253012048
+          ]
+        },
+        "n": 415,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.013513937821214928,
+            0.003353532058303142
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.004839239026034206,
+            0.012028230853483866
+          ]
+        }
+      },
+      "higher_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Internal_Only": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Nominal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Rect": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Selective_Internal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ]
+        },
+        "n": 407,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "kind": "C1_rho",
+      "level": 0.0,
+      "library": "J33",
+      "lower_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Internal_Only": [
+            0.75,
+            0.75
+          ],
+          "Nominal": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Rect": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Selective_Internal": [
+            0.29999999999999993,
+            0.29999999999999993
+          ]
+        },
+        "n": 8,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.7010355244755244,
+            0.1739644755244755
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.25103552447552446,
+            0.6239644755244755
+          ]
+        }
+      }
+    },
+    {
+      "all_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Internal_Only": [
+            0.21445783132530122,
+            0.21445783132530122
+          ],
+          "Nominal": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Rect": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Selective_Internal": [
+            0.20578313253012048,
+            0.20578313253012048
+          ]
+        },
+        "n": 415,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.013513937821214928,
+            0.003353532058303142
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.004839239026034206,
+            0.012028230853483866
+          ]
+        }
+      },
+      "higher_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Internal_Only": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Nominal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Rect": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Selective_Internal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ]
+        },
+        "n": 407,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "kind": "C1_rho",
+      "level": 0.5,
+      "library": "J33",
+      "lower_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Internal_Only": [
+            0.75,
+            0.75
+          ],
+          "Nominal": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Rect": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Selective_Internal": [
+            0.29999999999999993,
+            0.29999999999999993
+          ]
+        },
+        "n": 8,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.7010355244755244,
+            0.1739644755244755
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.25103552447552446,
+            0.6239644755244755
+          ]
+        }
+      }
+    },
+    {
+      "all_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Internal_Only": [
+            0.21445783132530122,
+            0.21445783132530122
+          ],
+          "Nominal": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Rect": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Selective_Internal": [
+            0.20578313253012048,
+            0.20578313253012048
+          ]
+        },
+        "n": 415,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.013513937821214928,
+            0.003353532058303142
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.004839239026034206,
+            0.012028230853483866
+          ]
+        }
+      },
+      "higher_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Internal_Only": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Nominal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Rect": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Selective_Internal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ]
+        },
+        "n": 407,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "kind": "C1_rho",
+      "level": 1.0,
+      "library": "J33",
+      "lower_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Internal_Only": [
+            0.75,
+            0.75
+          ],
+          "Nominal": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Rect": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Selective_Internal": [
+            0.29999999999999993,
+            0.29999999999999993
+          ]
+        },
+        "n": 8,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.7010355244755244,
+            0.1739644755244755
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.25103552447552446,
+            0.6239644755244755
+          ]
+        }
+      }
+    },
+    {
+      "all_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20578313253012048,
+            0.20578313253012048
+          ],
+          "Internal_Only": [
+            0.21445783132530122,
+            0.21445783132530122
+          ],
+          "Nominal": [
+            0.22308276900834106,
+            0.22308276900834106
+          ],
+          "Rect": [
+            0.20578313253012048,
+            0.20578313253012048
+          ],
+          "Selective_Internal": [
+            0.20578313253012048,
+            0.20578313253012048
+          ]
+        },
+        "n": 415,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.008674698795180721,
+            -0.008674698795180721
+          ],
+          "HCR_minus_Nominal": [
+            -0.017299636478220547,
+            -0.017299636478220547
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "higher_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Internal_Only": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Nominal": [
+            0.22157088240408246,
+            0.22157088240408246
+          ],
+          "Rect": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Selective_Internal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ]
+        },
+        "n": 407,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Nominal": [
+            -0.017639678472878444,
+            -0.017639678472878444
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "kind": "C2_delta",
+      "level": -0.5,
+      "library": "J33",
+      "lower_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.29999999999999993,
+            0.29999999999999993
+          ],
+          "Internal_Only": [
+            0.75,
+            0.75
+          ],
+          "Nominal": [
+            0.29999999999999993,
+            0.29999999999999993
+          ],
+          "Rect": [
+            0.29999999999999993,
+            0.29999999999999993
+          ],
+          "Selective_Internal": [
+            0.29999999999999993,
+            0.29999999999999993
+          ]
+        },
+        "n": 8,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.44999999999999996,
+            -0.44999999999999996
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "all_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Internal_Only": [
+            0.21445783132530122,
+            0.21445783132530122
+          ],
+          "Nominal": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Rect": [
+            0.20094389350408626,
+            0.21781136338360432
+          ],
+          "Selective_Internal": [
+            0.20578313253012048,
+            0.20578313253012048
+          ]
+        },
+        "n": 415,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.013513937821214928,
+            0.003353532058303142
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.004839239026034206,
+            0.012028230853483866
+          ]
+        }
+      },
+      "higher_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Internal_Only": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Nominal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Rect": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Selective_Internal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ]
+        },
+        "n": 407,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "kind": "C2_delta",
+      "level": 0.0,
+      "library": "J33",
+      "lower_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Internal_Only": [
+            0.75,
+            0.75
+          ],
+          "Nominal": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Rect": [
+            0.048964475524475526,
+            0.9239644755244756
+          ],
+          "Selective_Internal": [
+            0.29999999999999993,
+            0.29999999999999993
+          ]
+        },
+        "n": 8,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.7010355244755244,
+            0.1739644755244755
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            -0.25103552447552446,
+            0.6239644755244755
+          ]
+        }
+      }
+    },
+    {
+      "all_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20578313253012048,
+            0.20578313253012048
+          ],
+          "Internal_Only": [
+            0.21445783132530122,
+            0.21445783132530122
+          ],
+          "Nominal": [
+            0.20272817032336338,
+            0.21477636309444773
+          ],
+          "Rect": [
+            0.20578313253012048,
+            0.20578313253012048
+          ],
+          "Selective_Internal": [
+            0.20578313253012048,
+            0.20578313253012048
+          ]
+        },
+        "n": 415,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.008674698795180721,
+            -0.008674698795180721
+          ],
+          "HCR_minus_Nominal": [
+            -0.008993230564327239,
+            0.0030549622067570985
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "higher_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Internal_Only": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Nominal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Rect": [
+            0.20393120393120392,
+            0.20393120393120392
+          ],
+          "Selective_Internal": [
+            0.20393120393120392,
+            0.20393120393120392
+          ]
+        },
+        "n": 407,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Nominal": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "kind": "C2_delta",
+      "level": 0.5,
+      "library": "J33",
+      "lower_complete": {
+        "method_loss_intervals": {
+          "HCR": [
+            0.29999999999999993,
+            0.29999999999999993
+          ],
+          "Internal_Only": [
+            0.75,
+            0.75
+          ],
+          "Nominal": [
+            0.1415238355244755,
+            0.7665238355244756
+          ],
+          "Rect": [
+            0.29999999999999993,
+            0.29999999999999993
+          ],
+          "Selective_Internal": [
+            0.29999999999999993,
+            0.29999999999999993
+          ]
+        },
+        "n": 8,
+        "paired_loss_difference_intervals": {
+          "HCR_minus_Internal_Only": [
+            -0.44999999999999996,
+            -0.44999999999999996
+          ],
+          "HCR_minus_Nominal": [
+            -0.4665238355244755,
+            0.15847616447552448
+          ],
+          "HCR_minus_Rect": [
+            0.0,
+            0.0
+          ],
+          "HCR_minus_Selective_Internal": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ],
+  "scale_summary": {
+    "m10_exact_states": 59049,
+    "m10_shortlist_states": 2187,
+    "m10_paired_median_speedup": 45.94835673848284,
+    "m10_shortlist_max_regret": 0.005130566478587367,
+    "m32_shortlist_median_seconds": 0.13153059600006145,
+    "m32_shortlist_max_certificate_width": 0.1271170547439776,
+    "parity_exact_cases": 144,
+    "parity_max_error": 1.6653345369377348e-16
+  },
+  "limitations": [
+    "Known operational Y only; orientation bounds are finite-cohort outcome identification intervals for arbitrary missing E, not confidence intervals.",
+    "No held-out corrected-QA evaluation, no final representation selection, no scientific gate approval.",
+    "Source names do not establish independent corpora or conditional independence.",
+    "No exact benchmark at m>10; Shortlist-7 timing excludes optional lower-bound computation."
+  ]
+}
