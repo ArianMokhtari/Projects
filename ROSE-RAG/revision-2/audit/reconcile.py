@@ -19,6 +19,8 @@ def res(pattern):
 def rows(data,n):return list(csv.DictReader(io.StringIO(data[n].decode())))
 def eq(a,b,t=1e-10):assert abs(float(a)-float(b))<t,(a,b)
 def main():
+    if not __debug__:
+        raise SystemExit("Verification requires assertions. Disable -O, -OO and PYTHONOPTIMIZE.")
     # Earlier aggregate source archives: verify exact lineage without refitting.
     old=json.loads((ROOT/'audit/dev10_original_record.json').read_text())
     for n,h in old['source_hashes'].items():
@@ -121,5 +123,7 @@ def main():
     pilot={'input_sha256':sha(p.read_bytes()),'spec_sha256':r['spec_sha256'],'n':12,'candidate':dict(ca),'retrieve_all':dict(ra),'paired_counts':dict(pairs),'accuracy_delta':delta,'complete_retrieval':7,'same_answer_count':4,'changed_answers':0,'candidate_coverage':1.0,'retrieve_all_coverage':4/12,'candidate_selective_accuracy':8/12,'retrieve_all_selective_accuracy':3/4,'sources':sm,'settled_paid_posts':61,'settled_paid_cost_usd':str(cost),'remaining_from_2_50_usd_conditional_no_other_spend':str(Decimal('2.50')-cost),'elapsed_seconds':r['elapsed_this_session_seconds']}
     out={'stage':'DEV-13','status':'AUDIT_COMPLETE_NO_NEW_EXPERIMENTS','additional_api_cost_usd':'0','prior_dev10':old,'dev11':sim,'dev12':pilot,'limitations':['Checks archived sanitized outputs and aggregate provenance, not private raw retrieval text, original QA judgments or source generation.','Recomputes paired bootstrap from saved modeled risks; no generation/solver rerun.','DEV12 is a descriptive 12-cluster D-Validate pilot of candidate only and fixed all-source correction; no adaptive HCR evaluation or human gold.','No held-out official test, no final channel representation or scientific gate authorization.']}
     (ROOT/'audit'/'DEV13_evidence.json').write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\n')
-    print('verified 9 archived inputs; 13,200 synthetic rows, grid 131/59 of 231; all 12 QA rows, 61 settled posts;',cost,'USD; no API')
+    print(f"Verified 9 archived inputs, {len(keys):,} synthetic rows and {len(t)} pilot rows.")
+    print(f"Mixtures: {counts[0]} strict wins and {counts[1]} simultaneously supported wins out of {len(gg) - 1}.")
+    print(f"Archived pilot: {expected_post} settled requests, USD {cost}. This audit made no API calls.")
 if __name__=='__main__':main()

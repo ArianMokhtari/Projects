@@ -6,7 +6,7 @@ The original [v0.1.3 selected reproducibility release](https://github.com/ArianM
 
 ## Quick start — offline verification
 
-Use Python 3.12 and NumPy (the recorded verification environment additionally contains pandas and SciPy). Dependencies are listed in `requirements.txt`. From this folder, preferably in a working copy:
+Run these commands from `ROSE-RAG/revision-2/` in a working copy. The integrity check uses only the Python standard library. The numerical checks also need NumPy. See [requirements.txt](requirements.txt) for the versions used with Python 3.12. Leave assertions enabled for all three scripts.
 
 ```bash
 python audit/verify_package.py
@@ -14,7 +14,15 @@ python audit/reproduce_DEV10.py inputs
 python audit/reconcile.py
 ```
 
-The latter two scripts recompute selected descriptive summaries, paired uncertainty calculations, and counts from archived outputs. They rewrite their generated JSON outputs in `audit/`. They do not execute external retrieval, generation, QA judging, fitting or an API call. The historical numerical records, including adverse and unresolved comparisons, are preserved.
+The first command verifies the package manifest and the contents of all 11 ZIP files. The second reads the seven earlier study archives and regenerates `audit/consolidated_evidence.json` and `audit/orientation_missing_E_bounds.csv`. The third checks those seven archive hashes against the saved record, then recomputes the DEV-11 comparisons and DEV-12 pilot counts in `audit/DEV13_evidence.json`. The reported request count and cost belong to the original pilot. Verification runs offline and requires no API key, file transfer or model calls.
+
+### Where to check the reported results
+
+| Manuscript and supplement | Saved evidence |
+|---|---|
+| §6.12, Table S36 | In the DEV-11 ZIP, see `regime_paired_comparisons.csv`, `mixture_paired_comparisons.csv` and `worst_12_cell_comparisons.csv`. The equal-weight comparison is separate from the 231 grid points. |
+| §6.13, Table S37 and §S11.3 | The [support bounds](audit/orientation_missing_E_bounds.csv) cover 447 labeled questions. The [consolidated record](audit/consolidated_evidence.json) gives retrieval counts for all 499. The separate 12-cluster pilot is in `anonymized_pilot_rows.csv` in the DEV-12 ZIP. |
+| §6.14, Table S38 | Compare the [depth-limited](scalability/scaling_results.csv) and [shortlist](scalability/shortlist_results.csv) results. For more than ten sources the study reports bounds without an exact reference. |
 
 ## Contents and evaluation scope
 
@@ -29,7 +37,7 @@ The latter two scripts recompute selected descriptive summaries, paired uncertai
 - Open the DEV-11 notebook in Jupyter with the listed dependencies. Run all cells; it creates a checkpointed run directory and an output ZIP. It is an offline synthetic study, not a QA benchmark. A targeted NumPy indexing repair was made in the public runner (v1.0.1); the study design and numerical results recorded in the historical archive are unchanged. Expect a new protocol hash/output directory.
 - To regenerate S12's numerical data, copy `scalability/` to a separate working directory and execute `python benchmark.py` followed by `python shortlist.py`. These scripts write output files and may take time. Hardware-dependent timings need not match saved outputs.
 
-The notebooks in `source_archive/` are for method inspection. Their launch cells are disabled and they do **not** constitute an executable full reproduction on public inputs. Re-enabling live notebooks could invoke providers and incur charges. The original source code and archived results have distinct validation statuses.
+The 17 notebooks in [source_archive/](source_archive/) document the original workflow. Their launch cells are disabled. Instructions inside those notebooks about execution, credentials, budgets and sending outputs refer to the original study environment. Keep the launch cells disabled, since live calls could incur charges. The public package covers the offline checks above and omits the private inputs needed for full retrieval and generation.
 
 ## Provenance and availability
 

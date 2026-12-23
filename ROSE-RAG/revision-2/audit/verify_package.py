@@ -9,6 +9,8 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 def main():
+    if not __debug__:
+        raise SystemExit("Verification requires assertions. Disable -O, -OO and PYTHONOPTIMIZE.")
     manifest = json.loads((ROOT / "SHA256_MANIFEST.json").read_text())
     for name, digest in manifest.items():
         p = ROOT / name

@@ -14,7 +14,9 @@ def load_archive(path):
         return {name:z.read(name) for name in manifest}
 def readjson(x): return json.loads(x)
 def main():
-    root=Path(sys.argv[1]) if len(sys.argv)>1 else D/'inputs'
+    if not __debug__:
+        raise SystemExit("Verification requires assertions. Disable -O, -OO and PYTHONOPTIMIZE.")
+    root = Path(sys.argv[1]) if len(sys.argv) > 1 else D.parent / "inputs"
     sources={}
     def one(pattern):
         matches=list(root.glob(pattern))

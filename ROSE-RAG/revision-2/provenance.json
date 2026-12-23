@@ -74,11 +74,12 @@
     "file": "notebooks/DEV11_controlled_applicability_v1.0.1.ipynb",
     "original_name": "ROSE_RAG_R2_DEV_11_Offline_HCR_Applicability_JupyterHub_v1.0.0.ipynb",
     "original_sha256": "196d5ba2f343d8d533d89100b2b9023d03747de8ca358346b3fcbd25f9f36a7b",
-    "distributed_sha256": "791f114d223408402e882cbf7f981cc0a53437508662b276dcd6a25e30e18d5b",
+    "distributed_sha256": "84dc19ec11ea5d08c92e98c48b2807fa9870764a17f0f37d6167451328b4f4a8",
     "changes": [
       "summary axis fix",
       "new runner/version hash",
       "English opening documentation",
+      "clarify local output and checkpoint instructions in Markdown, retaining the executable cells from public v1.0.1",
       "clear notebook metadata and outputs"
     ]
   },
